@@ -1,4 +1,6 @@
 # ControlCoDesign_DigitalTwin_RL
+Control Co-Design for Digital Twin using Deep Reinforcement Learning with Auto-differentiation
+![DT_Susp_GIF](https://github.com/user-attachments/assets/535a7408-4301-4b0d-8536-cdeb1e6bf7b4)
 The codes and data were used for demonstrating the control co-design (CCD) method for digital twin-enabled systems with deep reinforcement learning and multi-generational design. The research will be shown in ASME IDETC/CIE 2025.
 1. Demonstration on a numerical example:
    * initial_samples_policy_value_dysys_CCD.m: main matlab codes for generating samples to initialize the neural networks for the policy and value function. This sample generation method was extended by Chen et al. (2018) 10.23919/ACC.2018.8431275 
